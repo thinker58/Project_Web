@@ -1,0 +1,40 @@
+
+.flex-main {
+  display: flex;
+  flex-direction: column; /* WICHTIG: Stapelt die inneren Sections untereinander */
+  gap: 20px;
+}
+
+.flex-main > section {
+  /* Flex: 1 ist hier nicht zwingend nötig, wenn column, 
+     aber schadet nicht. Wichtiger ist, dass sie volle Breite nehmen */
+  width: 100%; 
+  border: 1px solid #ddd; /* Optional: Visuelle Abgrenzung wie im Diagramm */
+  padding: 15px;
+  background-color: #fafafa;
+  box-sizing: border-box;
+}
+
+.flex-aside {
+  width: 300px;
+}
+
+/* NEU: Layout-Wrapper für Seiten mit Flex-Struktur */
+.flex-page-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex: 1; 
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px; /* Außenabstand für das Layout */
+}
+
+.flex-page-layout > main {
+  flex: 1; 
+}
+
+.flex-page-layout > aside {
+  width: 300px;
+  flex-shrink: 0; 
+}

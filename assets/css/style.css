@@ -1,0 +1,59 @@
+* {
+  font-family : Arial;
+}
+
+h1,h2,h3{
+    font-family: 'Arial', sans-serif;
+    color: rgb(0, 106, 255);
+    font-weight: bold;
+}
+nav {
+    background-color: #f0f0f0;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+nav a {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: rgba(241, 88, 5, 0.996);
+  color: white;
+  text-decoration: none;
+  margin: 5px;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: orange;
+}
+aside {
+  background-color: #f7fbff;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid black;
+  box-shadow: 0 1px 4px black;
+}
+
+
+label, legend {
+  font-weight: bold;
+}
+
+a[href^="mailto:"]::before {
+  content: "✉ ";
+  margin-right: 4px;
+  color: rgba(0, 72, 255, 0.778);
+}
+fieldset {
+  margin-bottom: 18px;
+  padding: 12px;
+  border: none;
+}
+button {
+  cursor: pointer;
+  font-weight: bold;
+}
+

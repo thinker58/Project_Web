@@ -1,0 +1,39 @@
+
+/* Styles für die Kachelansicht (index2.html) */
+
+.kachel-area {
+  display: flex;
+  flex-wrap: wrap; /* Erlaubt das Umbrechen der Kacheln */
+  gap: 20px;
+  padding: 20px;
+}
+
+.kachel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px; /* Feste Breite, damit Umbruch berechnet werden kann */
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+  background-color: #fafafa;
+  transition: box-shadow 0.3s ease;
+}
+
+.kachel:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.kachel img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+  object-fit: contain;
+}
+
+.kachel-title {
+  font-weight: bold;
+  text-align: center;
+}

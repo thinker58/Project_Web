@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Podcast-App  Abonnierte Podcasts</title>
+     <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="assets/css/flex.css">
+      <link rel="stylesheet" href="assets/css/layouting.css">
+  </head>
+  <body>
+    <!-- Kopfbereich -->
+    <header class ="site-header">
+          <div class="header-top">
+    <img src="assets/img/logo.png" alt="Podcast-App Logo" class="logo">
+    <h1 style="text-align:center">Podcast-App</h1>
+  </div>
+      <nav class="main-nav">
+        <a href="index.html">Startseite</a> |
+        <a href="index2.html">Kachelansicht</a> |
+        <a href="podcast.html">Podcast Details</a> |
+        <a href="episoden.html">Episoden Details</a> |
+        <a href="newPodcast.html">Neuen Podcast hinzufügen</a>
+      </nav>
+    </header>
+
+    <!-- Neuer Wrapper für Flex Layout -->
+    <div class="flex-page-layout">
+      <main class="flex-main">
+        
+        <!-- EPISODE 1 -->
+        <section>
+          <h1><strong>Informationen</strong> zur Episode</h1>
+          <p><strong><u>Podcast:</u></strong> programmier.bar</p>
+          <p>
+            <strong><u>Titel:</u></strong> Deep Dive 312: React ist nun doch ein Framework
+          </p>
+          <p>
+            <strong>Beschreibung:</strong> Eine kontroverse Diskussion darüber, ob die Bibliothek React durch neue Features mittlerweile als vollwertiges Framework angesehen werden muss.
+          </p>
+          <p><strong>Datum:</strong> 24.11.2025</p>
+        </section>
+
+        <section>
+          <h2>Abspielen</h2>
+          <p><audio controls>
+            <source src="episode1.mp3" type="audio/mpeg">
+            Ihr Browser unterstützt das Audio-Element nicht.
+          </audio></p>
+        </section>
+
+        <!-- EPISODE 2 -->
+        <section>
+          <h1><strong>Informationen</strong> zur Episode</h1>
+          <p><strong><u>Podcast:</u></strong> Working Draft</p>
+          <p>
+            <strong><u>Titel:</u></strong> Revision 823: Ersetzt Rust jetzt JavaScript?
+          </p>
+          <p>
+            <strong>Beschreibung:</strong> Wir beleuchten die Rolle von Rust in der modernen Webentwicklung und ob WebAssembly JavaScript verdrängen könnte.
+          </p>
+          <p><strong>Datum:</strong> 18.09.2025</p>
+        </section>
+
+        <section>
+          <h2>Abspielen</h2>
+          <p><audio controls>
+            <source src="episode2.mp3" type="audio/mpeg">
+            Ihr Browser unterstützt das Audio-Element nicht.
+          </audio></p>
+        </section>
+
+        <!-- EPISODE 3 -->
+        <section>
+          <h1><strong>Informationen</strong> zur Episode</h1>
+          <p><strong><u>Podcast:</u></strong> TechTalk</p>
+          <p>
+            <strong><u>Titel:</u></strong> Quantencomputing erklärt
+          </p>
+          <p>
+            <strong>Beschreibung:</strong> Ein Einsteiger-Guide in die komplexe Welt der Qubits und was diese Technologie für die Zukunft der Verschlüsselung bedeutet.
+          </p>
+          <p><strong>Datum:</strong> 05.10.2025</p>
+        </section>
+
+        <section>
+          <h2>Abspielen</h2>
+          <p><audio controls>
+            <source src="episode3.mp3" type="audio/mpeg">
+            Ihr Browser unterstützt das Audio-Element nicht.
+          </audio></p>
+        </section>
+
+      </main>
+      <aside class = "flex-aside">
+        <h2><strong>Neueste</strong> Episoden</h2>
+        <ul>
+          <li>
+            24.11.2025 – programmier.bar – Deep Dive 312: React ist nun doch ein
+            Framework
+          </li>
+          <li>
+            18.09.2025 – Working Draft – Revision 823: Ersetzt Rust jetzt
+            JavaScript?
+          </li>
+          <li>05.10.2025 – TechTalk – Quantencomputing erklärt</li>
+        </ul>
+      </aside>
+    </div>
+
+    <!-- Fußbereich -->
+    <footer>
+      <p style="text-align: center">&copy; by WebTech Inc.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+
+/* Layouting CSS für seitenübergreifende Strukturen */
+
+body {
+    /* WICHTIG: Padding unten hinzufügen, damit der fixierte Footer 
+       nicht den Inhalt am Ende der Seite verdeckt. 
+       Der Wert sollte der Höhe des Footers entsprechen oder etwas größer sein. */
+    padding-bottom: 60px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+    /* Visuelles Design */
+    background-color: #fafafa; /* Heller Hintergrund, damit Text lesbar ist */
+    border-top: 1px solid #ccc; /* Abgrenzung zum Inhalt */
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.05); /* Leichter Schatten nach oben */
+    
+    /* Zentrierung und Abstände */
+    padding: 10px 0;
+    z-index: 1000; /* Stellt sicher, dass der Footer über anderen Elementen liegt */
+    
+    /* Flexbox um den Inhalt (das p-Element) sicher zu zentrieren */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p {
+    margin: 0;
+    width: 100%;
+    text-align: center; /* Zur Sicherheit, falls Flexbox nicht greift */
+}
+
+.header-top {
+    display:flex;;
+}

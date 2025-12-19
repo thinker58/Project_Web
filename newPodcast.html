@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <title>Neuen Podcast Anlegen</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/form.css">
+    <link rel="stylesheet" href="assets/css/grid.css">
+    <link rel="stylesheet" href="assets/css/layouting.css">
+  </head>
+
+  <body>
+
+    <header class = "site-header">
+      <div class="header-top">
+        <img src="assets/img/logo.png" alt="Podcast-App Logo" class ="logo">
+        <h1 style="text-align:center">Podcast-App</h1>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html">Startseite</a> |
+         <a href="index2.html">Kachelansicht</a> |
+        <a href="podcast.html">Podcast Details</a> |
+        <a href="episoden.html">Episoden Details</a> |
+        <a href="newPodcast.html">Neuen Podcast hinzufügen</a>
+      </nav>
+    </header>
+
+    <!-- Neuer Wrapper für Grid Layout -->
+    <div class="grid-page-layout">
+      <main class="newPodcast-grid">
+        <h2>Neuen Podcast anlegen</h2>
+
+        <form
+          action="https://edu.inf.fh-dortmund.de/podcastService/testCreatePodcast.php"
+          method="post"
+        >
+
+          <fieldset>
+            <legend>Podcast-Informationen</legend>
+
+            <label class="required">
+               <span class="label-text">Titel:</span>
+              <input 
+                type="text"
+                name="pctitle"
+                required
+                maxlength="100"
+                placeholder="z.B. Working Draft"
+                pattern="[A-Z][A-Za-z0-9 ]{0,99}"
+                autofocus
+              >
+            </label>
+
+            <label>
+            <span class="label-text">Kategorien:</span>
+            <div class="kategorien-container">
+              <label><input type="checkbox" name="pccategories" value="Web-Entwicklung"> Web-Entwicklung</label>
+              <label><input type="checkbox" name="pccategories" value="Wissenschaft"> Wissenschaft</label>
+              <label><input type="checkbox" name="pccategories" value="Politik"> Politik</label>
+            </div>
+            </label>
+
+            <label>
+              <span class="label-text">Beschreibung:</span>
+              <textarea
+                name="pcdescription"
+                maxlength="500"
+                placeholder="Dieser Podcast behandelt..."
+              ></textarea>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Verantwortliche Personen</legend>
+
+            <label class ="required">
+              <span class="label-text">Autoren:</span>
+              <input 
+                type="text"
+                name="pcauthors"
+                required
+                pattern="([^,]+)(,[^,]+)*"
+                placeholder="z.B. Name1,Name2,Name3"
+              >
+            </label>
+
+           <label class="required">
+              <span class="label-text">Besitzer:</span>
+              <input 
+                type="text"
+                name="pcownername"
+                required
+                placeholder="Name des Besitzers/der Besitzer"
+              >
+            </label>
+
+            <label class="required">
+              <span class="label-text">Besitzer E-Mail:</span>
+              <input 
+                type="email"
+                name="pcowneremail"
+                pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                required
+                placeholder="z.B. name@beispiel.com"
+              >
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Letztes Update</legend>
+
+            <label class="required">
+              <span class="label-text">Datum:</span>
+              <input
+                type="date"
+                name="pclastupdatedate"
+                required
+                min="2000-01-01"
+                max="2060-01-01"
+              >
+            </label>
+             <label class="required">
+              <span class="label-text">Uhrzeit:</span>
+              <input type="time" name="pclastupdatetime" required>
+            </label>
+
+          </fieldset>
+
+          <button type="submit">Podcast speichern</button>
+        </form>
+      </main>
+      <aside class = "flex-aside">
+        <h2><strong>Neueste</strong> Episoden</h2>
+        <ul>
+          <li>
+            24.11.2025 – programmier.bar – Deep Dive 312: React ist nun doch ein
+            Framework
+          </li>
+          <li>
+            18.09.2025 – Working Draft – Revision 823: Ersetzt Rust jetzt
+            JavaScript?
+          </li>
+          <li>05.10.2025 – TechTalk – Quantencomputing erklärt</li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer>
+      <p style="text-align:center">&copy; by WebTech Inc.</p>
+    </footer>
+
+  </body>
+</html>

@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Podcast-App Podcast-Details</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/grid.css" />
+    <link rel="stylesheet" href="assets/css/layouting.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-top">
+        <img src="assets/img/logo.png" alt="Podcast-App Logo" class="logo" />
+        <h1 style="text-align:center">Podcast-App</h1>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Startseite</a> |
+         <a href="index2.html">Kachelansicht</a> |
+        <a href="podcast.html">Podcast Details</a> |
+        <a href="episoden.html">Episoden Details</a> |
+        <a href="newPodcast.html">Neuen Podcast hinzufügen</a>
+      </nav>
+    </header>
+
+    <!-- Neuer Wrapper für Grid Layout -->
+    <div class="grid-page-layout">
+      <main class="podcast-grid">
+        
+        <!-- Artikel 1 -->
+        <article class="podcast-block">
+          <!-- Bereich: Info (Oben Links) -->
+          <section class="podcast-info">
+            <h2>Working Draft</h2>
+            <p>
+              <strong>Beschreibung:</strong> Ein Podcast rund um Webentwicklung,
+              moderne Frontend-Technologien und Best Practices.
+            </p>
+            <p><strong>Autor*innen:</strong> Peter Müller, Lisa Sommer</p>
+            <p>
+              <strong>Besitzer*in:</strong>
+              <a href="mailto:peter.mueller@example.com">Peter Müller</a>
+            </p>
+            <p><strong>Kategorien:</strong> Webentwicklung, Frontend, Technik</p>
+            <p><strong>Letztes Update:</strong> 15.10.2025</p>
+          </section>
+
+          <!-- Bereich: Bild (Oben Rechts) - Aus der Info Section herausgelöst -->
+          <figure class="podcast-img-container">
+            <img src="assets/img/workingdraft.png" alt="Logo des Podcasts Working Draft" />
+          </figure>
+
+          <!-- Bereich: Episoden (Unten über volle Breite) -->
+          <section class="podcast-episodes">
+            <h3>Episoden:</h3>
+            <table class="episodes-table">
+              <thead>
+                <tr>
+                  <th>Titel</th>
+                  <th>Datum</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="episode.html">CSS-Tricks 2025</a></td>
+                  <td>15.10.2025</td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="episode.html">JavaScript-Frameworks im Vergleich</a>
+                  </td>
+                  <td>08.10.2025</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </article>
+
+        <!-- Artikel 2 -->
+        <article class ="podcast-block">
+          <section class ="podcast-info">
+            <h2>Programmier.bar</h2>
+            <p>
+              <strong>Beschreibung:</strong> Entwickler sprechen über
+              aktuelle Tech-Trends und Projekte.
+            </p>
+            <p><strong>Autor/en:</strong> Max Becker, Laura Klein</p>
+            <p>
+              <strong>Besitzer:</strong>
+              <a href="mailto:max.becker@example.com">Max Becker</a>
+            </p>
+            <p><strong>Kategorien:</strong> Backend, Webentwicklung</p>
+            <p><strong>Letztes Update:</strong> 20.10.2025</p>
+          </section>
+
+          <figure class="podcast-img-container">
+            <img src="assets/img/programmier-baa.png" alt="Logo des Podcasts Programmier.bar" />
+          </figure>
+
+          <section class ="podcast-episodes">
+            <h3>Episoden:</h3>
+            <table class="episodes-table">
+              <thead>
+                <tr>
+                  <th>Titel</th>
+                  <th>Datum</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="episode.html">React ist nun doch ein Framework</a></td>
+                  <td>20.10.2025</td>
+                </tr>
+                <tr>
+                  <td><a href="episode.html">Rust für Webentwickler</a></td>
+                  <td>10.10.2025</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </article>
+
+        <!-- Artikel 3 -->
+        <article class="podcast-block">
+          <section class="podcast-info">
+            <h2>TechTalk</h2>
+            <p>
+              <strong>Beschreibung:</strong> Diskussionsrunde zu neuen
+              Technologien und IT-Trends.
+            </p>
+            <p><strong>Autor*innen:</strong> Anna Schmidt</p>
+            <p>
+              <strong>Besitzer*in:</strong>
+              <a href="mailto:anna.schmidt@example.com">Anna Schmidt</a>
+            </p>
+            <p><strong>Kategorien:</strong> IT, Trends</p>
+            <p><strong>Letztes Update:</strong> 05.10.2025</p>
+          </section>
+          
+          <figure class="podcast-img-container">
+            <img src="assets/img/techtalk.png" alt="Logo des Podcasts TechTalk" />
+          </figure>
+
+          <section class="podcast-episodes">
+            <h3>Episoden:</h3>
+            <table class="episodes-table">
+              <thead>
+                <tr>
+                  <th>Titel</th>
+                  <th>Datum</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="episode.html">Quantencomputing erklärt</a></td>
+                  <td>05.10.2025</td>
+                </tr>
+                <tr>
+                  <td><a href="episode.html">Die Zukunft von KI</a></td>
+                  <td>01.10.2025</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </article>
+      </main>
+
+      <aside>
+        <h2>Neueste Episoden</h2>
+        <ul>
+          <li>
+            24.11.2025 – programmier.bar – Deep Dive 312: React ist nun doch ein
+            Framework
+          </li>
+          <li>
+            18.09.2025 – Working Draft – Revision 823: Ersetzt Rust jetzt
+            JavaScript?
+          </li>
+          <li>05.10.2025 – TechTalk – Quantencomputing erklärt</li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer>
+      <p style="text-align: center">&copy; by WebTech Inc.</p>
+    </footer>
+  </body>
+</html>

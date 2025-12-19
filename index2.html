@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>Podcast-App – Kachelansicht</title>
+
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  
+  <link rel="stylesheet" href="assets/css/index.css">
+
+  <link rel="stylesheet" href="assets/css/flex.css">
+  <link rel="stylesheet" href="assets/css/layouting.css">
+
+ 
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="header-top">
+      <img src="assets/img/logo.png" alt="Podcast-App Logo" class="logo">
+      <h1 class="site-title">Podcast-App</h1>
+    </div>
+
+   
+    <nav class="main-nav">
+        <a href="index.html">Startseite</a> |
+        <a href="index2.html">Kachelansicht</a> |
+        <a href="podcast.html">Podcast Details</a> |
+        <a href="episoden.html">Episoden Details</a> |
+        <a href="newPodcast.html">Neuen Podcast hinzufügen</a>
+      </nav>
+  </header>
+
+
+  <!-- Neuer Wrapper für Flex Layout -->
+  <div class="flex-page-layout">
+    <main class="flex-main">
+      <section class="kachel-area" aria-label="Abonnierte Podcasts (Kachelansicht)">
+      
+
+        <a class="kachel" href="podcast.html">
+          <img src="assets/img/workingdraft.png" alt="Working Draft Podcast Logo">
+          <span class="kachel-title">Working Draft</span>
+        </a>
+
+        <a class="kachel" href="podcast.html">
+          <img src="assets/img/programmier-baa.png" alt="programmier.bar Podcast Logo">
+          <span class="kachel-title">programmier.bar</span>
+        </a>
+
+        <a class="kachel" href="podcast.html">
+          <img src="assets/img/techtalk.png" alt="TechTalk Podcast Logo">
+          <span class="kachel-title">TechTalk</span>
+        </a>
+
+        <a class="kachel" href="podcast.html">
+          <img src="assets/img/logo.png" alt="Podcast 4 Logo">
+          <span class="kachel-title">Podcast 4</span>
+        </a>
+
+       
+      </section>
+    </main>
+
+    <aside class="flex-aside">
+      <h2>Neueste Episoden</h2>
+      <ul>
+        <li>24.11.2025 – programmier.bar – Deep Dive 312</li>
+        <li>18.09.2025 – Working Draft – Revision 823</li>
+        <li>05.10.2025 – TechTalk – Quantencomputing erklärt</li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; by WebTech Inc.</p>
+  </footer>
+</body>
+</html>

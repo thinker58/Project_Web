@@ -1,0 +1,81 @@
+.kategorien-container label {
+  display: block;
+  margin-left: 150px; 
+  font-weight: normal;
+}
+form input:not([type="date"]):not([type="time"]):not(:placeholder-shown):invalid {
+  background-color: crimson;
+  
+}
+form input[type="date"]:invalid,form input[type="time"]:invalid{
+background-color: crimson;
+}
+
+
+label.required .label-text::after {
+  content: " *";
+  color: red;
+  margin-left: 4px;
+}
+
+form label {
+  display: block;       
+  margin-top: 10px;
+}
+form textarea {
+  display: block;
+  width: calc(150px + 320px - 12px);
+  height: 120px;
+  padding: 8px;
+  resize: vertical;
+  border: 1px solid #ddd;
+  margin-top: 6px;
+}
+form input:focus:not([type="checkbox"]) {
+  background-color: #eeeeff;
+  outline: none;
+  border-bottom-color: #0dff00f9;
+  box-shadow: 0 2px 6px rgba(0,106,255,0.06);
+}
+fieldset {
+  border-top: 3px solid #cfe4ff;
+  padding: 14px 12px 18px 12px;
+  margin-bottom: 18px;
+  border-radius: 0 0 6px 6px;
+}
+legend {
+  padding: 4px 10px;
+  border-left: 2px solid #cfe4ff;
+  border-right: 2px solid #cfe4ff;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+form input[type="text"],
+form input[type="email"],
+form input[type="date"],
+form input[type="time"],
+form input[type="search"],
+form input[type="url"],
+form input[type="tel"] {
+  width: 320px;
+  padding: 6px 8px;
+  border: none;
+  border-bottom: 2px solid #ccc; 
+  background: transparent;
+  font-size: 1rem;
+}
+button[type="submit"],button {
+  background-color: rgba(0, 106, 255, 0.996);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.987);
+  padding: 5px 20px;
+  
+}
+button[type="submit"]:hover,
+button:hover {
+  background-color: blue;
+}
+
+
